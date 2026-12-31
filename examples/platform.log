@@ -1,0 +1,10 @@
+2026-12-01T08:15:00Z INFO [BOOT-OK] UEFI initialized
+2026-12-01T08:16:00Z WARN [ECC-CE] ECC corrected error on DIMM A1
+2026-12-01T08:16:08Z WARN [ECC-CE] ECC corrected error on DIMM A1
+2026-12-01T08:18:03Z ERROR [AER-101] PCIe link retrain detected on port 4
+2026-12-01T08:18:08Z ERROR [AER-101] PCIe link retrain detected on port 4
+2026-12-01T08:19:22Z INFO [NVME-OK] NVMe namespace detected
+2026-12-02T08:38:10Z CRITICAL [THERM-LIMIT] CPU thermal limit exceeded
+2026-12-02T08:44:00Z ERROR [BIOS-210] BIOS configuration load failed
+2026-12-02T08:45:10Z INFO [BOOT-OK] UEFI initialized
+garbled line with no timestamp or severity

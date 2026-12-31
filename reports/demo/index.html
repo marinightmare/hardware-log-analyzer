@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Hardware Log Analyzer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f6;color:#102d34;font:16px system-ui}
+main{max-width:1280px;margin:auto;padding:40px 24px}
+header{border-top:5px solid #007c72;padding:24px 0}h1{font-size:clamp(30px,5vw,48px);margin:0}
+p{line-height:1.55}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.metrics div,section{background:white;padding:16px;border:1px solid #cbdcdb;border-radius:8px}
+span,strong{display:block}strong{font-size:24px;overflow-wrap:anywhere}span{color:#466367}
+.layout{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:12px;margin:14px 0}
+pre{white-space:pre-wrap;font-size:14px}h2{margin:0 0 9px;font-size:19px}
+.scroll{overflow:auto;border:1px solid #cbdcdb;border-radius:6px}
+table{border-collapse:collapse;width:100%;background:white}td,th{text-align:left;vertical-align:top;
+padding:11px;border-bottom:1px solid #dbe8e7;min-width:75px}th{background:#e1efed}
+input{padding:9px;font:inherit;margin:8px 0 12px;max-width:100%}label{font-weight:600}
+</style>
+<main>
+<header><h1>Hardware Log Analyzer</h1><p>Source: synthetic. Categories are triage leads. Detail rows follow input order and may be capped.</p></header>
+<div class="metrics"><div><span>events</span><strong>14</strong></div><div><span>detail rows</span><strong>14</strong></div><div><span>uncounted signature events</span><strong>0</strong></div></div><div class="layout"><section><h2>Severity</h2><pre>{&quot;INFO&quot;: 4, &quot;WARNING&quot;: 3, &quot;ERROR&quot;: 5, &quot;CRITICAL&quot;: 1, &quot;UNKNOWN&quot;: 1}</pre></section><section><h2>Categories</h2><pre>{&quot;Firmware&quot;: 4, &quot;Memory&quot;: 3, &quot;PCIe&quot;: 2, &quot;Storage&quot;: 2, &quot;Thermal&quot;: 1, &quot;Unclassified&quot;: 1, &quot;Power&quot;: 1}</pre></section><section><h2>Events By Source Date</h2><pre>{&quot;2026-12-01&quot;: 6, &quot;2026-12-02&quot;: 7, &quot;Undated&quot;: 1}</pre></section><section><h2>Top Repeat Signatures</h2><pre>[[&quot;Memory&quot;, &quot;ECC-CE&quot;, &quot;ecc corrected error on dimm a1&quot;, 2], [&quot;PCIe&quot;, &quot;AER-101&quot;, &quot;pcie link retrain detected on port 4&quot;, 2], [&quot;Thermal&quot;, &quot;THERM-LIMIT&quot;, &quot;cpu thermal limit exceeded&quot;, 1], [&quot;Firmware&quot;, &quot;BIOS-210&quot;, &quot;bios configuration load failed&quot;, 1], [&quot;Power&quot;, &quot;PSU-LOW&quot;, &quot;psu undervoltage reported&quot;, 1], [&quot;Memory&quot;, &quot;ECC-UE&quot;, &quot;dram ecc uncorrectable error&quot;, 1], [&quot;Storage&quot;, &quot;DISK-1&quot;, &quot;nvme command timed out&quot;, 1]]</pre></section></div>
+<label for="filter">Filter evidence</label><br><input id="filter" type="search">
+<div class="scroll"><table><thead><tr><th scope="col">source</th><th scope="col">line</th><th scope="col">timestamp</th><th scope="col">severity</th><th scope="col">code</th><th scope="col">category</th><th scope="col">message</th></tr></thead><tbody><tr><td>platform.log</td><td>1</td><td>2026-12-01T08:15:00Z</td><td>INFO</td><td>BOOT-OK</td><td>Firmware</td><td>UEFI initialized</td></tr><tr><td>platform.log</td><td>2</td><td>2026-12-01T08:16:00Z</td><td>WARNING</td><td>ECC-CE</td><td>Memory</td><td>ECC corrected error on DIMM A1</td></tr><tr><td>platform.log</td><td>3</td><td>2026-12-01T08:16:08Z</td><td>WARNING</td><td>ECC-CE</td><td>Memory</td><td>ECC corrected error on DIMM A1</td></tr><tr><td>platform.log</td><td>4</td><td>2026-12-01T08:18:03Z</td><td>ERROR</td><td>AER-101</td><td>PCIe</td><td>PCIe link retrain detected on port 4</td></tr><tr><td>platform.log</td><td>5</td><td>2026-12-01T08:18:08Z</td><td>ERROR</td><td>AER-101</td><td>PCIe</td><td>PCIe link retrain detected on port 4</td></tr><tr><td>platform.log</td><td>6</td><td>2026-12-01T08:19:22Z</td><td>INFO</td><td>NVME-OK</td><td>Storage</td><td>NVMe namespace detected</td></tr><tr><td>platform.log</td><td>7</td><td>2026-12-02T08:38:10Z</td><td>CRITICAL</td><td>THERM-LIMIT</td><td>Thermal</td><td>CPU thermal limit exceeded</td></tr><tr><td>platform.log</td><td>8</td><td>2026-12-02T08:44:00Z</td><td>ERROR</td><td>BIOS-210</td><td>Firmware</td><td>BIOS configuration load failed</td></tr><tr><td>platform.log</td><td>9</td><td>2026-12-02T08:45:10Z</td><td>INFO</td><td>BOOT-OK</td><td>Firmware</td><td>UEFI initialized</td></tr><tr><td>platform.log</td><td>10</td><td></td><td>UNKNOWN</td><td></td><td>Unclassified</td><td>garbled line with no timestamp or severity</td></tr><tr><td>bench.csv</td><td>2</td><td>2026-12-02T09:00:00Z</td><td>WARNING</td><td>PSU-LOW</td><td>Power</td><td>PSU undervoltage reported</td></tr><tr><td>bench.csv</td><td>3</td><td>2026-12-02T09:10:00Z</td><td>ERROR</td><td>ECC-UE</td><td>Memory</td><td>DRAM ECC uncorrectable error</td></tr><tr><td>bench.csv</td><td>4</td><td>2026-12-02T09:12:00Z</td><td>INFO</td><td>FW-OK</td><td>Firmware</td><td>Firmware integrity check completed</td></tr><tr><td>bench.csv</td><td>5</td><td>2026-12-02T09:16:00Z</td><td>ERROR</td><td>DISK-1</td><td>Storage</td><td>NVMe command timed out</td></tr></tbody></table></div>
+<p id="count" aria-live="polite"></p>
+</main>
+<script>
+const input = document.querySelector('#filter');
+const rows = [...document.querySelectorAll('tbody tr')];
+function update() {
+  const query = input.value.trim().toLowerCase();
+  let shown = 0;
+  for (const row of rows) {
+    row.hidden = !row.textContent.toLowerCase().includes(query);
+    if (!row.hidden) shown++;
+  }
+  document.querySelector('#count').textContent = shown + ' of ' + rows.length + ' evidence rows';
+}
+input.addEventListener('input', update);
+update();
+</script></html>

@@ -1,0 +1,202 @@
+{
+  "summary": {
+    "events": 14,
+    "detail_rows": 14,
+    "severity": {
+      "INFO": 4,
+      "WARNING": 3,
+      "ERROR": 5,
+      "CRITICAL": 1,
+      "UNKNOWN": 1
+    },
+    "categories": {
+      "Firmware": 4,
+      "Memory": 3,
+      "PCIe": 2,
+      "Storage": 2,
+      "Thermal": 1,
+      "Unclassified": 1,
+      "Power": 1
+    },
+    "events_by_source_date": {
+      "2026-12-01": 6,
+      "2026-12-02": 7,
+      "Undated": 1
+    },
+    "top_repeat_signatures": [
+      [
+        "Memory",
+        "ECC-CE",
+        "ecc corrected error on dimm a1",
+        2
+      ],
+      [
+        "PCIe",
+        "AER-101",
+        "pcie link retrain detected on port 4",
+        2
+      ],
+      [
+        "Thermal",
+        "THERM-LIMIT",
+        "cpu thermal limit exceeded",
+        1
+      ],
+      [
+        "Firmware",
+        "BIOS-210",
+        "bios configuration load failed",
+        1
+      ],
+      [
+        "Power",
+        "PSU-LOW",
+        "psu undervoltage reported",
+        1
+      ],
+      [
+        "Memory",
+        "ECC-UE",
+        "dram ecc uncorrectable error",
+        1
+      ],
+      [
+        "Storage",
+        "DISK-1",
+        "nvme command timed out",
+        1
+      ]
+    ],
+    "uncounted_signature_events": 0
+  },
+  "rows": [
+    {
+      "source": "platform.log",
+      "line": 1,
+      "timestamp": "2026-12-01T08:15:00Z",
+      "severity": "INFO",
+      "code": "BOOT-OK",
+      "category": "Firmware",
+      "message": "UEFI initialized"
+    },
+    {
+      "source": "platform.log",
+      "line": 2,
+      "timestamp": "2026-12-01T08:16:00Z",
+      "severity": "WARNING",
+      "code": "ECC-CE",
+      "category": "Memory",
+      "message": "ECC corrected error on DIMM A1"
+    },
+    {
+      "source": "platform.log",
+      "line": 3,
+      "timestamp": "2026-12-01T08:16:08Z",
+      "severity": "WARNING",
+      "code": "ECC-CE",
+      "category": "Memory",
+      "message": "ECC corrected error on DIMM A1"
+    },
+    {
+      "source": "platform.log",
+      "line": 4,
+      "timestamp": "2026-12-01T08:18:03Z",
+      "severity": "ERROR",
+      "code": "AER-101",
+      "category": "PCIe",
+      "message": "PCIe link retrain detected on port 4"
+    },
+    {
+      "source": "platform.log",
+      "line": 5,
+      "timestamp": "2026-12-01T08:18:08Z",
+      "severity": "ERROR",
+      "code": "AER-101",
+      "category": "PCIe",
+      "message": "PCIe link retrain detected on port 4"
+    },
+    {
+      "source": "platform.log",
+      "line": 6,
+      "timestamp": "2026-12-01T08:19:22Z",
+      "severity": "INFO",
+      "code": "NVME-OK",
+      "category": "Storage",
+      "message": "NVMe namespace detected"
+    },
+    {
+      "source": "platform.log",
+      "line": 7,
+      "timestamp": "2026-12-02T08:38:10Z",
+      "severity": "CRITICAL",
+      "code": "THERM-LIMIT",
+      "category": "Thermal",
+      "message": "CPU thermal limit exceeded"
+    },
+    {
+      "source": "platform.log",
+      "line": 8,
+      "timestamp": "2026-12-02T08:44:00Z",
+      "severity": "ERROR",
+      "code": "BIOS-210",
+      "category": "Firmware",
+      "message": "BIOS configuration load failed"
+    },
+    {
+      "source": "platform.log",
+      "line": 9,
+      "timestamp": "2026-12-02T08:45:10Z",
+      "severity": "INFO",
+      "code": "BOOT-OK",
+      "category": "Firmware",
+      "message": "UEFI initialized"
+    },
+    {
+      "source": "platform.log",
+      "line": 10,
+      "timestamp": "",
+      "severity": "UNKNOWN",
+      "code": "",
+      "category": "Unclassified",
+      "message": "garbled line with no timestamp or severity"
+    },
+    {
+      "source": "bench.csv",
+      "line": 2,
+      "timestamp": "2026-12-02T09:00:00Z",
+      "severity": "WARNING",
+      "code": "PSU-LOW",
+      "category": "Power",
+      "message": "PSU undervoltage reported"
+    },
+    {
+      "source": "bench.csv",
+      "line": 3,
+      "timestamp": "2026-12-02T09:10:00Z",
+      "severity": "ERROR",
+      "code": "ECC-UE",
+      "category": "Memory",
+      "message": "DRAM ECC uncorrectable error"
+    },
+    {
+      "source": "bench.csv",
+      "line": 4,
+      "timestamp": "2026-12-02T09:12:00Z",
+      "severity": "INFO",
+      "code": "FW-OK",
+      "category": "Firmware",
+      "message": "Firmware integrity check completed"
+    },
+    {
+      "source": "bench.csv",
+      "line": 5,
+      "timestamp": "2026-12-02T09:16:00Z",
+      "severity": "ERROR",
+      "code": "DISK-1",
+      "category": "Storage",
+      "message": "NVMe command timed out"
+    }
+  ],
+  "source_mode": "synthetic",
+  "note": "Source: synthetic. Categories are triage leads. Detail rows follow input order and may be capped."
+}

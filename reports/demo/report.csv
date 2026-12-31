@@ -1,0 +1,15 @@
+source,line,timestamp,severity,code,category,message
+platform.log,1,2026-12-01T08:15:00Z,INFO,BOOT-OK,Firmware,UEFI initialized
+platform.log,2,2026-12-01T08:16:00Z,WARNING,ECC-CE,Memory,ECC corrected error on DIMM A1
+platform.log,3,2026-12-01T08:16:08Z,WARNING,ECC-CE,Memory,ECC corrected error on DIMM A1
+platform.log,4,2026-12-01T08:18:03Z,ERROR,AER-101,PCIe,PCIe link retrain detected on port 4
+platform.log,5,2026-12-01T08:18:08Z,ERROR,AER-101,PCIe,PCIe link retrain detected on port 4
+platform.log,6,2026-12-01T08:19:22Z,INFO,NVME-OK,Storage,NVMe namespace detected
+platform.log,7,2026-12-02T08:38:10Z,CRITICAL,THERM-LIMIT,Thermal,CPU thermal limit exceeded
+platform.log,8,2026-12-02T08:44:00Z,ERROR,BIOS-210,Firmware,BIOS configuration load failed
+platform.log,9,2026-12-02T08:45:10Z,INFO,BOOT-OK,Firmware,UEFI initialized
+platform.log,10,,UNKNOWN,,Unclassified,garbled line with no timestamp or severity
+bench.csv,2,2026-12-02T09:00:00Z,WARNING,PSU-LOW,Power,PSU undervoltage reported
+bench.csv,3,2026-12-02T09:10:00Z,ERROR,ECC-UE,Memory,DRAM ECC uncorrectable error
+bench.csv,4,2026-12-02T09:12:00Z,INFO,FW-OK,Firmware,Firmware integrity check completed
+bench.csv,5,2026-12-02T09:16:00Z,ERROR,DISK-1,Storage,NVMe command timed out

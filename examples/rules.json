@@ -1,0 +1,5 @@
+{
+  "Memory": ["ECC", "DIMM", "DRAM", "DDR5"],
+  "PCIe": "\\b(pcie|aer|link retrain)\\b",
+  "Firmware": ["BIOS", "UEFI", "Firmware"]
+}
