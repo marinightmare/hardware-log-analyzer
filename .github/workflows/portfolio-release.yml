@@ -1,0 +1,27 @@
+name: Create portfolio release
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/portfolio-release.yml'
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'marinightmare/hardware-log-analyzer'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.before }}
+          persist-credentials: false
+      - name: Publish the verified source and reviewer assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          commit="$(git rev-parse HEAD)"
+          git archive --format=zip --prefix='hardware-log-analyzer/' -o '/tmp/hardware-log-analyzer-v1.0.0.zip' "$commit"
+          cp reports/demo/index.html /tmp/demo-report.html
+          gh release create v1.0.0 '/tmp/hardware-log-analyzer-v1.0.0.zip' 'docs/Hardware_Log_Analyzer_Portfolio.pdf' /tmp/demo-report.html --target "$commit" --title 'Hardware Log Analyzer v1.0.0' --notes 'AI-assisted hardware validation portfolio project by David Chu. The repository contains the source, bilingual documentation and reproducible test evidence.'
