@@ -1,6 +1,6 @@
 # Hardware Log Analyzer
 
-A Python tool for triaging platform validation logs across DRAM/ECC, PCIe, firmware, storage, power and thermal events. Part of David Chu's hardware validation portfolio. AI-assisted development.
+A Python tool for triaging platform validation logs across DRAM/ECC, PCIe, firmware, storage, power and thermal events.
 
 - [English hiring brief](docs/Hardware_Log_Analyzer_Portfolio.pdf)
 - [Engineering guide](docs/engineering.md) · [Test evidence](docs/test-results.md)
